@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aryan Soni | Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <a href="#home" class="logo">Aryan<span>.</span></a>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </div>
+
+    <nav id="nav-menu">
+      <a href="#home" onclick="toggleMenu()">Home</a>
+      <a href="#about" onclick="toggleMenu()">About</a>
+      <a href="#projects" onclick="toggleMenu()">Projects</a>
+      <a href="#education" onclick="toggleMenu()">Timeline</a>
+      <a href="#contact" onclick="toggleMenu()">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero-section">
+    <div class="hero-content animate">
+      <p class="greeting">Hello, I'm</p>
+      <h1 class="hero-name">Aryan Soni</h1>
+      <h2 class="hero-role">Computer Science Engineer</h2>
+      <p class="hero-desc">
+        Passionate about Artificial Intelligence, Cloud Computing, and building 
+        scalable software solutions.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary-btn">View Work</a>
+        <a href="#contact" class="btn secondary-btn">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section animate">
+    <div class="container about-container">
+      <div class="about-image">
+        <img src="assest/profile.png" alt="Aryan Soni">
+      </div>
+      
+      <div class="about-text">
+        <h2 class="section-title">About Me</h2>
+        <p>
+          I am a Computer Science Engineering student with a strong interest in
+          <strong>Artificial Intelligence</strong>, <strong>Cloud Computing</strong>, and <strong>modern software
+          development</strong>. I actively build real-world projects and participate in
+          workshops and industry-recognized certifications.
+        </p>
+        <p>
+          I am a passionate learner with strong problem-solving skills,
+          effective communication abilities, and a continuous drive to improve
+          through hands-on experience and collaboration.
+        </p>
+        
+        <div class="mini-skills">
+          <span>Python</span>
+          <span>C++</span>
+          <span>Cloud</span>
+          <span>AI/ML</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section light-bg animate">
+    <div class="container">
+      <h2 class="section-title center-title">Featured Projects</h2>
+      
+      <div class="projects-grid">
+        <a href="https://github.com/AryanSoni-debug/Smart-Home-Assistant" target="_blank" class="project-card">
+          <div class="card-icon"><i class="fas fa-home"></i></div>
+          <div class="card-content">
+            <h3>Smart Home Assistant</h3>
+            <p>A voice-activated assistant built with Python that automates home functionalities through an interactive interface.</p>
+            <div class="tech-stack">
+              <span>Python</span><span>HTML</span><span>Automation</span>
+            </div>
+          </div>
+          <div class="card-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <a href="https://github.com/AryanSoni-debug/Daily-schedular-" target="_blank" class="project-card">
+          <div class="card-icon"><i class="fas fa-calendar-check"></i></div>
+          <div class="card-content">
+            <h3>Daily Scheduler App</h3>
+            <p>A productivity tool to manage tasks and plan schedules efficiently, featuring local storage data persistence.</p>
+            <div class="tech-stack">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+          </div>
+          <div class="card-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="section animate">
+    <div class="container">
+      <h2 class="section-title center-title">Education & Events</h2>
+      
+      <div class="timeline-grid">
+        <div class="timeline-col">
+          <h3 class="col-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+          <div class="timeline-card">
+            <h4>B.Tech in CSE (Core)</h4>
+            <p class="institution">Rungta College of Engineering</p>
+            <span class="date">2024 - 2028 (Expected)</span>
+          </div>
+        </div>
+
+        <div class="timeline-col">
+          <h3 class="col-title"><i class="fas fa-ticket-alt"></i> Workshops</h3>
+          <ul class="event-list">
+            <li><span>DevFest</span> – IIIT Raipur</li>
+            <li><span>Roots & Routes</span> – Infinite Coders Club</li>
+            <li><span>DotNet Program</span> – Microsoft</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications" class="section light-bg animate">
+    <div class="container">
+      <h2 class="section-title center-title">Certifications</h2>
+
+      <div class="certificate-grid">
+
+        <div class="certificate-card">
+          <div class="cert-img-wrapper">
+             <img src="assest/tcs.jpg" alt="TCS" onerror="this.style.display='none'">
+          </div>
+          <div class="cert-info">
+            <h4>TCS iON Career Edge</h4>
+            <p>Young Professional</p>
+          </div>
+        </div>
+
+        <div class="certificate-card">
+          <div class="cert-img-wrapper">
+            <img src="assest/ai agent.jpg" alt="AI Agents" onerror="this.style.display='none'">
+          </div>
+          <div class="cert-info">
+            <h4>5-Day AI Agents</h4>
+            <p>Google & Kaggle</p>
+          </div>
+        </div>
+
+        <div class="certificate-card">
+           <div class="cert-img-wrapper">
+            <img src="assest/kaggle community member.jpg" alt="Community Member" onerror="this.style.display='none'">
+           </div>
+          <div class="cert-info">
+            <h4>Kaggle Community Member</h4>
+            <p>Kaggle</p>
+          </div>
+        </div>
+
+        <div class="certificate-card">
+           <div class="cert-img-wrapper">
+            <img src="assest/infosis.jpg" alt="Infosys Springboard" onerror="this.style.display='none'">
+           </div>
+          <div class="cert-info">
+            <h4>Infosys Springboard</h4>
+            <p>Programming in C</p>
+          </div>
+        </div>
+
+        <div class="certificate-card">
+           <div class="cert-img-wrapper">
+            <img src="assest/ui ux.jpg" alt="UI/UX Design" onerror="this.style.display='none'">
+           </div>
+          <div class="cert-info">
+            <h4>UI/UX Design Webinar</h4>
+            <p>GUVI & HCL</p>
+          </div>
+        </div>
+
+        <div class="certificate-card">
+           <div class="cert-img-wrapper">
+            <img src="assest/python coder.jpg" alt="Python Coder" onerror="this.style.display='none'">
+           </div>
+          <div class="cert-info">
+            <h4>Python Coder</h4>
+            <p>Kaggle</p>
+          </div>
+        </div>
+
+        <div class="certificate-card">
+           <div class="cert-img-wrapper">
+            <img src="assest/coade forker.jpg" alt="Code Forker" onerror="this.style.display='none'">
+           </div>
+          <div class="cert-info">
+            <h4>Code Forker</h4>
+            <p>Kaggle</p>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+  <section id="skills" class="section animate">
+    <div class="container">
+      <h2 class="section-title center-title">Technical Skills</h2>
+      
+      <div class="skills-wrapper">
+        <div class="skill-category">
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span>C</span><span>C++</span><span>Python</span><span>Kotlin</span><span>JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3>Tools & Frameworks</h3>
+          <div class="skill-tags">
+             <span>Android Studio</span><span>VS Code</span><span>GitHub</span><span>Git</span><span>HTML/CSS</span>
+          </div>
+        </div>
+        
+        <div class="skill-category">
+          <h3>Soft Skills</h3>
+          <div class="skill-tags">
+             <span>Leadership</span><span>Problem Solving</span><span>Communication</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="footer-content">
+      <h2>Let's Connect</h2>
+      <p>Open to opportunities and collaborations.</p>
+      
+      <div class="social-links">
+        <a href="mailto:aryansanjaysoni6@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/aryan-soni-941517366?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/AryanSoni-debug"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com/aryans_oni_?igsh=MWZvaDNjd3A5OWY3NQ=="><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById("nav-menu");
+      const icon = document.querySelector(".menu-toggle i");
+      
+      nav.classList.toggle("active");
+      
+      // Switch icon between bars and times (X)
+      if (nav.classList.contains("active")) {
+        icon.classList.remove("fa-bars");
+        icon.classList.add("fa-times");
+      } else {
+        icon.classList.remove("fa-times");
+        icon.classList.add("fa-bars");
+      }
+    }
+
+    /* SCROLL ANIMATION */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("show");
+        }
+      });
+    });
+
+    const hiddenElements = document.querySelectorAll(".animate");
+    hiddenElements.forEach((el) => observer.observe(el));
+  </script>
+
+</body>
+</html>
